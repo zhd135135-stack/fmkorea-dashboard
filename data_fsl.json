@@ -1,66 +1,54 @@
 {
   "source": "fsl",
   "collection_range": {
-    "start": "2026-12-01 10:01",
-    "end": "2026-12-02 09:59"
+    "start": "2026-12-02 10:01",
+    "end": "2026-12-03 09:59"
   },
   "total_posts": 1,
-  "total_views": 1999,
-  "avg_views_per_post": 1999,
+  "total_views": 708,
+  "avg_views_per_post": 708,
   "posts": [
     {
-      "title": "지금 인게임으로는 fsl도 의미없을듯",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10613655147",
-      "views": 1999,
-      "comments": 6,
-      "date": "13:39",
+      "title": "피어스 이분 농심가셨나보네",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10618411280",
+      "views": 708,
+      "comments": 0,
+      "date": "22:18",
       "category": "FSL·프로게이머",
-      "sentiment": "negative"
+      "sentiment": "positive"
     }
   ],
   "sentiment": {
-    "positive": 0,
+    "positive": 100,
     "neutral": 0,
-    "negative": 100
+    "negative": 0
   },
   "top_issues": {
-    "positive": "없음",
-    "negative": "FSL 무의미성 논의",
+    "positive": "선수 활약 감탄",
+    "negative": "없음",
     "neutral": "없음"
   },
   "keywords": [
     {
-      "topic": "FSL",
+      "topic": "피어스",
       "count": 1,
       "pct": "100.0%",
-      "tags": "의미성, 게임밸런스"
+      "tags": "프로게이머, 활약"
     },
     {
-      "topic": "인게임",
+      "topic": "농심",
       "count": 1,
       "pct": "100.0%",
-      "tags": "게임상태, 패치"
+      "tags": "팀, 이적"
     }
   ],
   "churn_signals": [],
-  "esports_disengagement_signals": [
-    "FSL 경쟁성 의문",
-    "게임밸런스 불만",
-    "리그 가치성 부정"
-  ],
+  "esports_disengagement_signals": [],
   "fsl_mention_rate": "100.0%",
-  "impact_score": 7.2,
+  "impact_score": 3.2,
   "viewer_engagement_estimate": "2.1K",
-  "last_updated": "2026-12-02 01:57",
+  "last_updated": "2026-12-03 07:18",
   "history": [
-    {
-      "label": "07/17",
-      "date": "2026-07-17",
-      "esi": 10.0,
-      "posts": 4,
-      "esports": 1,
-      "positive": 50
-    },
     {
       "label": "07/20",
       "date": "2026-07-20",
@@ -772,6 +760,14 @@
       "posts": 1,
       "esports": 1,
       "positive": 0
+    },
+    {
+      "label": "12/03",
+      "date": "2026-12-03",
+      "esi": 10.0,
+      "posts": 1,
+      "esports": 1,
+      "positive": 100
     }
   ]
 }
