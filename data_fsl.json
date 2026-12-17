@@ -1,28 +1,19 @@
 {
   "source": "fsl",
   "collection_range": {
-    "start": "2026-12-15 10:01",
-    "end": "2026-12-16 09:59"
+    "start": "2026-12-16 10:01",
+    "end": "2026-12-17 09:59"
   },
-  "total_posts": 2,
-  "total_views": 3370,
-  "avg_views_per_post": 1685,
+  "total_posts": 1,
+  "total_views": 868,
+  "avg_views_per_post": 868,
   "posts": [
     {
-      "title": "FC PRO ALL STAR 대진표",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10660163421",
-      "views": 3042,
-      "comments": 9,
-      "date": "12.15",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "곽프로 유니폼 도착쓰",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10659067909",
-      "views": 328,
-      "comments": 0,
-      "date": "12.15",
+      "title": "곽준혁",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10661698347",
+      "views": 868,
+      "comments": 5,
+      "date": "12.16",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     }
@@ -39,16 +30,8 @@
   "fsl_mention_rate": "0%",
   "impact_score": 5.0,
   "viewer_engagement_estimate": "0K",
-  "last_updated": "2026-12-16 21:01",
+  "last_updated": "2026-12-17 15:49",
   "history": [
-    {
-      "label": "07/23",
-      "date": "2026-07-23",
-      "esi": 10.0,
-      "posts": 29,
-      "esports": 19,
-      "positive": 34
-    },
     {
       "label": "07/24",
       "date": "2026-07-24",
@@ -758,6 +741,14 @@
       "date": "2026-12-16",
       "esi": 10.0,
       "posts": 2,
+      "esports": 1,
+      "positive": 0
+    },
+    {
+      "label": "12/17",
+      "date": "2026-12-17",
+      "esi": 10.0,
+      "posts": 1,
       "esports": 1,
       "positive": 0
     }
