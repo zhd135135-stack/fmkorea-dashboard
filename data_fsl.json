@@ -1,370 +1,469 @@
 {
   "source": "fsl",
   "collection_range": {
-    "start": "2026-12-17 10:01",
-    "end": "2026-12-18 09:59"
+    "start": "2026-12-18 10:01",
+    "end": "2026-12-19 09:59"
   },
-  "total_posts": 40,
-  "total_views": 28073,
-  "avg_views_per_post": 701,
+  "total_posts": 51,
+  "total_views": 19247,
+  "avg_views_per_post": 377,
   "posts": [
     {
-      "title": "2026 FC PRO 개인전 2일차 대진표",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666229225",
-      "views": 2614,
-      "comments": 5,
-      "date": "19:53",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 드디어 나온 곽의 스스 5골 ㄷㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666219661",
-      "views": 215,
-      "comments": 0,
-      "date": "19:47",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "???:뭐? 두심스스빨로 우승했다고?",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666219604",
-      "views": 10000,
-      "comments": 4,
-      "date": "19:47",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "돌아온 곽",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666217896",
-      "views": 201,
-      "comments": 0,
-      "date": "19:47",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 쐐기골ㄹㄹㄹㄹㄹ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666217198",
-      "views": 212,
-      "comments": 0,
-      "date": "19:46",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 역습 크로스심리전 파워슛 역전골ㄹㄹㄹㄹㄹ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666213347",
-      "views": 335,
-      "comments": 0,
-      "date": "19:45",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "곽준혁 저기서 파워슛 ㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666213406",
-      "views": 86,
-      "comments": 0,
-      "date": "19:45",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "와 곽프로 피파력 뭐냐고 진짜 ㅋㅋㅋㅋ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666212540",
-      "views": 250,
-      "comments": 1,
-      "date": "19:45",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 스스없어도 드리블돌파 트릭스터 활용 동점골ㄹㄹㄹㄹㄹ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666210517",
-      "views": 144,
-      "comments": 0,
-      "date": "19:44",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 쿠쿠레야 미친 몸빵 ㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666198430",
-      "views": 192,
-      "comments": 1,
-      "date": "19:39",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 반페르시 아크로바틱 동점골ㄹㄹㄹㄹㄹ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666193312",
-      "views": 185,
-      "comments": 0,
-      "date": "19:37",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "뭔 이슈지",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666168008",
-      "views": 237,
-      "comments": 0,
-      "date": "19:26",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "곽은 다르다 ㅋㅋ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666143944",
-      "views": 844,
-      "comments": 0,
-      "date": "19:16",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 크로스의 신이 된 곽 크로스로만 3골 ㄷㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666141216",
-      "views": 239,
+      "title": "원더08 중1때 슈챔 찍었구나",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669518967",
+      "views": 2231,
       "comments": 2,
-      "date": "19:15",
+      "date": "21:43",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 라브 역습 역크전개 3대0 ㄷㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666138427",
-      "views": 219,
+      "title": "오늘 경기 결과 및 남은 매치업",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669203042",
+      "views": 212,
+      "comments": 2,
+      "date": "20:07",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l DILL VS WONDERO08] 연장후반 추가시간 역주행하다 플립플랩 2연속으로 제끼는 원더08 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669196437",
+      "views": 5394,
+      "comments": 4,
+      "date": "20:05",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "괜히 피파판 최고 슈퍼스타가 아니네 ㅋㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669193447",
+      "views": 703,
+      "comments": 1,
+      "date": "20:04",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "원재 사전에 볼돌이란 없다",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669192846",
+      "views": 541,
+      "comments": 1,
+      "date": "20:03",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "마갈량의 가호",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669188693",
+      "views": 117,
+      "comments": 1,
+      "date": "20:02",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "역주행 ㅋㅋㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669187292",
+      "views": 275,
+      "comments": 1,
+      "date": "20:01",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "원더가 진짜 미친게 저 상황에서 개인기 침 ㅋㅋㅋㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669186615",
+      "views": 237,
+      "comments": 1,
+      "date": "20:01",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l DILL VS WONDERO08] 원더08 흐름 뒤집으면서 역전골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669183429",
+      "views": 302,
+      "comments": 0,
+      "date": "20:01",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l DILL VS WONDERO08] 딜 PK 마갈량 해버린 앙리 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669178155",
+      "views": 201,
+      "comments": 2,
+      "date": "19:59",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "PK 홈런 ㅋㅋㅋㅋㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669176559",
+      "views": 46,
+      "comments": 0,
+      "date": "19:58",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "막공 쫄깃하네 ㅋㅋㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669169177",
+      "views": 75,
+      "comments": 0,
+      "date": "19:56",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l DILL VS WONDERO08] 원더08 풀백 오버래핑 QW 크로스 동점골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669164555",
+      "views": 252,
+      "comments": 1,
+      "date": "19:55",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "원더가 심박수가 낮은 유형인가보네요",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669117152",
+      "views": 573,
+      "comments": 2,
+      "date": "19:41",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l DILL VS WONDERO08] 원더08 만드라고라 볼란치 공격가담 침투 멀티골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669099464",
+      "views": 241,
+      "comments": 1,
+      "date": "19:36",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l DILL VS WONDERO08] 원더08 만드라고라 짧게 리턴패스 레슛 선제골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669091901",
+      "views": 70,
+      "comments": 2,
+      "date": "19:34",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "원더는 스콧 센터백 쓰네",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669038877",
+      "views": 229,
       "comments": 0,
       "date": "19:14",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "곽 두심스스 없어도 ㅋㅋㅋ 개잘하네",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666135180",
-      "views": 657,
-      "comments": 2,
-      "date": "19:12",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "곽 스스없어도 잘하네요 ㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666133683",
-      "views": 35,
-      "comments": 0,
-      "date": "19:12",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 라우타로 스스대신 넛맥돌파 ㄷㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666131670",
+      "title": "[FC PRO ALL-STAR l DILL VS WONDERO08] 원더08 레반 걷는 심리전 후 슛 동점골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669019067",
       "views": 216,
-      "comments": 1,
-      "date": "19:11",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "곽프로 폼이 너무 좋은데 ?",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666131860",
-      "views": 190,
-      "comments": 0,
-      "date": "19:11",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l KWAK VS BLOOM] 곽 반페르시 수침 아크로바틱 선제골ㄹㄹㄹㄹㄹ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666122606",
-      "views": 92,
       "comments": 0,
       "date": "19:07",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "오피셜) 2026 하이원 E스포츠 FC온라인 부분 수상내역",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10666070379",
-      "views": 561,
+      "title": "지금까지만 보면 밴픽 실패인가",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669019918",
+      "views": 120,
       "comments": 0,
-      "date": "18:55",
+      "date": "19:07",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "드롭스땜에 틀어놓고있는데",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665519367",
-      "views": 386,
-      "comments": 0,
-      "date": "15:23",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "원더08 상대선수 4141 좋아보이는데",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665500908",
-      "views": 223,
-      "comments": 2,
-      "date": "15:15",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "한국 애들 왜이리 못해",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665496824",
-      "views": 1527,
-      "comments": 0,
-      "date": "15:14",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "딴나라는 다 1신특 플레이라 고전하는듯",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665493231",
-      "views": 327,
+      "title": "원더가 이거이기면 호석이랑하나?",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10669004205",
+      "views": 222,
       "comments": 3,
-      "date": "15:12",
+      "date": "19:01",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "지금 두심스스에 매몰되어있어서 그런건가 ?",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665492774",
-      "views": 201,
-      "comments": 0,
-      "date": "15:12",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "원더 호석 둘 다 패자조라니",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665489096",
-      "views": 190,
-      "comments": 0,
-      "date": "15:10",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "국제대회가 1신특만 쓰던가",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665486792",
-      "views": 1446,
-      "comments": 2,
-      "date": "15:09",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l WONDER08 VS NGUYENMINH] 원더08 치명적인 패스미스 ㄷㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665483720",
-      "views": 925,
-      "comments": 0,
-      "date": "15:08",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "호석 원더 둘다 패자조 가겠네",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665481026",
-      "views": 940,
-      "comments": 1,
-      "date": "12.17",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l WONDER08 VS NGUYENMINH] 골대맞고 손맞고 들어가는 개억까 프리킥 ㄷㄷㄷㄷㄷ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665468591",
-      "views": 591,
-      "comments": 3,
-      "date": "12.17",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "아니 중간중간 보는데 외국애들 다 고산지대에서 겜함?ㅋㅋ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665465927",
-      "views": 218,
-      "comments": 1,
-      "date": "12.17",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "[FC PRO ALL-STAR l WONDER08 VS NGUYENMINH] 원더08 빠르게 따라가는 침착한 동점골ㄹㄹㄹㄹㄹ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665464016",
-      "views": 382,
-      "comments": 0,
-      "date": "12.17",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "원재 표정 뭐임ㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665444347",
-      "views": 1032,
-      "comments": 0,
-      "date": "12.17",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "대회가 오랜만이어서 그런가...",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665389672",
-      "views": 236,
-      "comments": 0,
-      "date": "12.17",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "호석아..",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665371591",
-      "views": 786,
+      "title": "결국 이긴 호석의 따봉 ㅋㅋㅋㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668971750",
+      "views": 385,
       "comments": 5,
-      "date": "12.17",
+      "date": "18:51",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "선제골 먹히고 심박수가 떨어지네",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665358534",
-      "views": 104,
-      "comments": 0,
-      "date": "12.17",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "이거 단판지면 바로 탈락인가요?",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665356987",
-      "views": 235,
+      "title": "따봉호석이",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668970606",
+      "views": 227,
       "comments": 4,
-      "date": "12.17",
+      "date": "18:50",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "국제대회 특",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665342119",
-      "views": 268,
+      "title": "억까 이겨냈다 ㄹㅇ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668969325",
+      "views": 190,
       "comments": 1,
-      "date": "12.17",
+      "date": "18:50",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     },
     {
-      "title": "이번 국제대회도 저번이랑 똑같은 룰인가",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10665322266",
-      "views": 332,
-      "comments": 7,
-      "date": "12.17",
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 새로운 코너킥 패턴으로 앞서가는 호석 골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668965560",
+      "views": 105,
+      "comments": 0,
+      "date": "18:48",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 호석 라브 QW 역습전개 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668962604",
+      "views": 71,
+      "comments": 0,
+      "date": "18:47",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "억까 ㅈ된다",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668960991",
+      "views": 61,
+      "comments": 0,
+      "date": "18:47",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 호석의 추가시간 걷어내기와 줍줍의 마지막 공격 버저비터 동점골 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668958870",
+      "views": 105,
+      "comments": 0,
+      "date": "18:46",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "와 ㅅㅂ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668955803",
+      "views": 232,
+      "comments": 1,
+      "date": "18:44",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 호석 추가시간 쓰로인 키미히 ZD 골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668941464",
+      "views": 60,
+      "comments": 0,
+      "date": "18:38",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 호석 전매특허 QW 후 크로스 선제골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668933013",
+      "views": 137,
+      "comments": 6,
+      "date": "18:34",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "줍줍 ㅈㄴ 잘하는데 ㅋㅋㅋㅋㅋㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668916173",
+      "views": 694,
+      "comments": 1,
+      "date": "18:26",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 호석 대회에서 처음 본 역크로스 슈터링 골 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668900463",
+      "views": 237,
+      "comments": 0,
+      "date": "18:19",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "희안하게 대회가 항상 이기는 애들만 맥박이 오르넼ㅋㅋ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668888635",
+      "views": 228,
+      "comments": 1,
+      "date": "18:13",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 호석 넛맥돌파후 ZW 역전골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668878869",
+      "views": 113,
+      "comments": 0,
+      "date": "18:09",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS HOSEOK] 호석 볼란치 수침 역크로스 설계 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668868576",
+      "views": 103,
+      "comments": 0,
+      "date": "18:04",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "원더 호석 둘다 생존",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668558547",
+      "views": 207,
+      "comments": 2,
+      "date": "16:16",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l WONDER08 VS LIYU] 상대의 실수를 놓치지 않는 원더08 역전골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668556549",
+      "views": 667,
+      "comments": 1,
+      "date": "16:16",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l WONDER08 VS LIYU] 원더08 루이스 디아스 수침 퍼터 동점골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668551281",
+      "views": 221,
+      "comments": 1,
+      "date": "16:13",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "근데 왜 원더 센백이 스콧이냐",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668545532",
+      "views": 162,
+      "comments": 0,
+      "date": "16:11",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l WONDER08 VS LIYU] 원더08 레반 넛맥 돌파후 침착한 드리블 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668536859",
+      "views": 119,
+      "comments": 0,
+      "date": "16:07",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l WONDER08 VS LIYU] 내려앉는 상대의 수비를 뚫는 원더08의 미친 공격전개 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668518333",
+      "views": 209,
+      "comments": 0,
+      "date": "15:59",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l WONDER08 VS LIYU] 원더08 레반 수침 역크로스 헤더 선제골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668499854",
+      "views": 625,
+      "comments": 1,
+      "date": "15:52",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l JUBJUB VS JIFFYJAY]  지피제이 미친 트릭스터 개인기 활용 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668371834",
+      "views": 207,
+      "comments": 0,
+      "date": "14:54",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l HOSEOK VS BLOOM] 호석 호나우두 라브침투 쐐기골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668345179",
+      "views": 137,
+      "comments": 1,
+      "date": "12.18",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l HOSEOK VS BLOOM] 호석 또라이같은 ZW 패스길 ㄷㄷㄷㄷㄷ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668340637",
+      "views": 675,
+      "comments": 3,
+      "date": "12.18",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l HOSEOK VS BLOOM] 호석 볼란치 패침 크로스 발리슛 선제골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668337137",
+      "views": 75,
+      "comments": 0,
+      "date": "12.18",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "호석이 크로스 키컨은 조심해야겠네요",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668314901",
+      "views": 189,
+      "comments": 0,
+      "date": "12.18",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l HOSEOK VS BLOOM] 호석 알도사리 라브침투후 박스안 드리블 역전골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668311595",
+      "views": 213,
+      "comments": 0,
+      "date": "12.18",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l HOSEOK VS BLOOM] 호석 침착한 지공전개 동점골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668297865",
+      "views": 65,
+      "comments": 0,
+      "date": "12.18",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "[FC PRO ALL-STAR l HOSEOK VS BLOOM] 호석의 코너킥 선제골ㄹㄹㄹㄹㄹ",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668285764",
+      "views": 72,
+      "comments": 0,
+      "date": "12.18",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "호석 원더 오늘 지면 탈락인가?",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10668280130",
+      "views": 199,
+      "comments": 1,
+      "date": "12.18",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     }
@@ -381,16 +480,8 @@
   "fsl_mention_rate": "0%",
   "impact_score": 5.0,
   "viewer_engagement_estimate": "0K",
-  "last_updated": "2026-12-18 15:07",
+  "last_updated": "2026-12-19 14:52",
   "history": [
-    {
-      "label": "07/25",
-      "date": "2026-07-25",
-      "esi": 10.0,
-      "posts": 4,
-      "esports": 3,
-      "positive": 50
-    },
     {
       "label": "07/28",
       "date": "2026-07-28",
@@ -1101,6 +1192,14 @@
       "esi": 10.0,
       "posts": 40,
       "esports": 20,
+      "positive": 0
+    },
+    {
+      "label": "12/19",
+      "date": "2026-12-19",
+      "esi": 10.0,
+      "posts": 51,
+      "esports": 34,
       "positive": 0
     }
   ]
