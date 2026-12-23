@@ -1,19 +1,28 @@
 {
   "source": "fsl",
   "collection_range": {
-    "start": "2026-12-21 10:01",
-    "end": "2026-12-22 09:59"
+    "start": "2026-12-22 10:01",
+    "end": "2026-12-23 09:59"
   },
-  "total_posts": 1,
-  "total_views": 780,
-  "avg_views_per_post": 780,
+  "total_posts": 2,
+  "total_views": 1174,
+  "avg_views_per_post": 587,
   "posts": [
+    {
+      "title": "26년 랏과 25년 원더08",
+      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10682536208",
+      "views": 269,
+      "comments": 4,
+      "date": "02:39",
+      "category": "FSL·프로게이머",
+      "sentiment": "neutral"
+    },
     {
       "title": "요즘 폼 좋은 선수 누구있음?",
       "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10679283013",
-      "views": 780,
+      "views": 905,
       "comments": 2,
-      "date": "02:18",
+      "date": "12.22",
       "category": "FSL·프로게이머",
       "sentiment": "neutral"
     }
@@ -30,16 +39,8 @@
   "fsl_mention_rate": "0%",
   "impact_score": 5.0,
   "viewer_engagement_estimate": "0K",
-  "last_updated": "2026-12-22 16:15",
+  "last_updated": "2026-12-23 15:50",
   "history": [
-    {
-      "label": "07/30",
-      "date": "2026-07-30",
-      "esi": 10.0,
-      "posts": 2,
-      "esports": 1,
-      "positive": 0
-    },
     {
       "label": "07/31",
       "date": "2026-07-31",
@@ -750,6 +751,14 @@
       "esi": 0.0,
       "posts": 1,
       "esports": 0,
+      "positive": 0
+    },
+    {
+      "label": "12/23",
+      "date": "2026-12-23",
+      "esi": 10.0,
+      "posts": 2,
+      "esports": 1,
       "positive": 0
     }
   ]
