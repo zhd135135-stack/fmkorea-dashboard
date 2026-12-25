@@ -1,45 +1,26 @@
 {
   "source": "fsl",
   "collection_range": {
-    "start": "2026-12-23 10:01",
-    "end": "2026-12-24 09:59"
+    "start": "2026-12-24 10:01",
+    "end": "2026-12-25 09:59"
   },
-  "total_posts": 2,
-  "total_views": 10859,
-  "avg_views_per_post": 5429,
-  "posts": [
-    {
-      "title": "2027 FSL 최종 로스터",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10685010575",
-      "views": 10000,
-      "comments": 12,
-      "date": "21:58",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "26년 랏과 25년 원더08",
-      "url": "https://www.fmkorea.com/index.php?mid=fifa_online&category=8064047289&document_srl=10682536208",
-      "views": 859,
-      "comments": 4,
-      "date": "12.23",
-      "category": "FSL·프로게이머",
-      "sentiment": "neutral"
-    }
-  ],
+  "total_posts": 0,
+  "total_views": 0,
+  "avg_views_per_post": 0,
+  "posts": [],
   "sentiment": {
-    "positive": 33,
-    "neutral": 34,
-    "negative": 33
+    "positive": 0,
+    "neutral": 0,
+    "negative": 0
   },
   "top_issues": {},
   "keywords": [],
   "churn_signals": [],
   "esports_disengagement_signals": [],
   "fsl_mention_rate": "0%",
-  "impact_score": 5.0,
+  "impact_score": 0,
   "viewer_engagement_estimate": "0K",
-  "last_updated": "2026-12-24 15:58",
+  "last_updated": "2026-12-25 16:19",
   "history": [
     {
       "label": "08/01",
